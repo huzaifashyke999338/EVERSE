@@ -1,0 +1,18 @@
+{
+  "name": "e-verse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "E-Verse esports tournament platform (backend + frontend)",
+  "scripts": {
+    "dev": "concurrently -n backend,frontend -c blue,magenta \"npm:dev:backend\" \"npm:dev:frontend\"",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "seed": "npm --prefix backend run seed",
+    "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "concurrently": "^8.2.2",
+    "playwright": "^1.60.0"
+  }
+}
